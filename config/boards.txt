@@ -1,0 +1,7 @@
+# One board per line: <ats>:<company-slug>. Public, no login, no API key.
+# greenhouse -> https://boards-api.greenhouse.io/v1/boards/<slug>/jobs
+# ashby      -> https://api.ashbyhq.com/posting-api/job-board/<slug>
+# lever      -> https://api.lever.co/v0/postings/<slug>
+greenhouse:anthropic
+ashby:openai
+ashby:mistral.ai

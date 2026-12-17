@@ -1,0 +1,7 @@
+# your personal data never leaves your machine
+config.env
+my/
+data/
+*.pdf
+__pycache__/
+.venv/

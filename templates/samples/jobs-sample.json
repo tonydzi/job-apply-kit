@@ -1,0 +1,8 @@
+[
+  {"company": "examplelab", "title": "Forward Deployed Engineer", "url": "https://example.com/jobs/1", "location": "San Francisco, CA", "description": "Deploy LLM systems at customers."},
+  {"company": "examplelab", "title": "Research Engineer, Evals", "url": "https://example.com/jobs/2", "location": "London, UK", "description": "Build evaluation harnesses."},
+  {"company": "examplelab", "title": "Software Engineering Intern", "url": "https://example.com/jobs/3", "location": "Remote", "description": "Summer internship."},
+  {"company": "examplepay", "title": "Director, Stablecoin Partnerships", "url": "https://example.com/jobs/4", "location": "New York, NY", "description": "Stablecoin BD."},
+  {"company": "examplepay", "title": "Office Coordinator", "url": "https://example.com/jobs/5", "location": "New York, NY", "description": "Front desk."},
+  {"company": "examplecloud", "title": "Account Executive, GPU Cloud", "url": "https://example.com/jobs/6", "location": "Remote - US", "description": "Sell GPU capacity."}
+]

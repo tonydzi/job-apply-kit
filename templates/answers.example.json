@@ -1,0 +1,19 @@
+{
+  "_comment": "Answers to standard application-form questions. Most automatic rejections come from these ANSWERS, not from the CV. Fill each from a document. null = unknown: the agent stops that application and asks you. Never guess a Yes or No. The values filled in below are format examples only; replace them or set them to null.",
+  "location_current": null,
+  "willing_to_relocate": null,
+  "relocation_targets": [],
+  "work_authorization": {
+    "US": {"authorized": null, "needs_sponsorship": null, "basis": "citizen | permanent resident | visa type, as on your document"},
+    "EU": {"authorized": null, "needs_sponsorship": null, "basis": ""},
+    "UK": {"authorized": null, "needs_sponsorship": null, "basis": "do not infer UK from an EU passport"}
+  },
+  "salary_expectation": {"currency": "USD", "base_min": null, "note": "answer inside the posted range; base is not OTE; never convert the number across currencies"},
+  "notice_period_weeks": null,
+  "travel_percent_max": null,
+  "security_clearance": null,
+  "how_did_you_hear": "company careers page",
+  "links": {"github": "", "linkedin": "", "website": ""},
+  "eeo_questions": "decline to answer",
+  "never_auto_answer": ["date of birth", "legal signatures", "anything that commits money"]
+}

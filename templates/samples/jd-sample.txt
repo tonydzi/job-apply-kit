@@ -1,0 +1,15 @@
+Forward Deployed Engineer
+
+You will deploy our LLM platform inside customer environments and own the path from pilot to production.
+
+What you will do
+- Build retrieval-augmented generation pipelines in Python and TypeScript.
+- Design evaluation suites and golden datasets before every release.
+- Integrate with customer systems such as Salesforce and ServiceNow over OAuth.
+- Run deployments on AWS or GCP with Docker and Kubernetes.
+- Work with customer security teams through security reviews.
+
+What we look for
+- 4+ years of production software engineering.
+- Strong Python. SQL. Experience with observability and tracing.
+- Comfortable with 25% travel.

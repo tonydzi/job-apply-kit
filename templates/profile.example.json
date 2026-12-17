@@ -1,0 +1,31 @@
+{
+  "_comment": "Your master profile: the ONE source of truth for facts about you. Every CV is built from here; never type a fact straight into a CV. Format follows jsonresume.org. Everything below is a fictional example; replace it.",
+  "basics": {
+    "name": "Alex Morgan",
+    "label": "Forward Deployed Engineer",
+    "email": "alex.morgan@example.com",
+    "phone": "+1 303 555 0130",
+    "location": {"city": "Denver", "region": "CO", "countryCode": "US"},
+    "profiles": [{"network": "GitHub", "url": "https://github.com/alexmorgan-example"}],
+    "summary": "Forward deployed engineer with 6 years in production software."
+  },
+  "work": [
+    {
+      "name": "Example Applied AI",
+      "position": "Deployment Engineer",
+      "startDate": "2022-03",
+      "endDate": "",
+      "highlights": [
+        "Deployed a production assistant into a customer VPC; data never leaves the region.",
+        "Cut p95 latency from 3.9 s to 1.7 s by batching embeddings."
+      ],
+      "x_proof": ["link, document or person who can confirm each highlight"]
+    }
+  ],
+  "education": [{"institution": "Example State University", "studyType": "BSc", "area": "Computer Science"}],
+  "skills": [{"name": "Python"}, {"name": "TypeScript"}, {"name": "SQL"}],
+  "x_role_summaries": {
+    "fde": "Forward deployed engineer with 6 years in production software, the last 3 deploying LLM systems inside customer environments.",
+    "devrel": "Engineer who teaches: 6 years shipping production software and 20 public workshops."
+  }
+}
