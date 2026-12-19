@@ -1,0 +1,19 @@
+{
+  "name": "job-apply-kit",
+  "description": "Plug-and-play job application kit for AI agents.",
+  "owner": {
+    "name": "Anton Dziatkovskii / Palo Alto AI Research Lab",
+    "url": "https://github.com/tonydzi"
+  },
+  "plugins": [
+    {
+      "name": "job-apply-kit",
+      "source": "./",
+      "description": "Job application pipeline for agents: find, shortlist, 21 role archetypes, tailored CV, 7-second recruiter skim, ATS check, submit, track.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Anton Dziatkovskii / Palo Alto AI Research Lab"
+      }
+    }
+  ]
+}

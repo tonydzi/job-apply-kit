@@ -1,0 +1,14 @@
+{
+  "name": "job-apply-kit",
+  "version": "1.0.0",
+  "description": "Job application pipeline for agents: find, shortlist, 21 role archetypes, tailored CV, 7-second recruiter skim, ATS check, submit, track.",
+  "author": {
+    "name": "Anton Dziatkovskii / Palo Alto AI Research Lab",
+    "url": "https://github.com/tonydzi"
+  },
+  "homepage": "https://github.com/tonydzi/job-apply-kit",
+  "repository": "https://github.com/tonydzi/job-apply-kit",
+  "license": "MIT",
+  "keywords": ["claude-code", "agent-skills", "job-search", "cv", "ats", "career"],
+  "skills": ["./skills/"]
+}

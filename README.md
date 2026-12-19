@@ -34,6 +34,15 @@ The installer creates your private folders (`my/`, `data/`, git-ignored), copies
 2. List the company boards you care about in `config/boards.txt`.
 3. Tell your agent: **"apply to jobs"** (Claude Code picks the `job-apply` skill), or for other agents: "read AGENTS.md and run the job-apply pipeline".
 
+### Or as a Claude Code plugin
+
+```
+/plugin marketplace add tonydzi/job-apply-kit
+/plugin install job-apply-kit@job-apply-kit
+```
+
+Or through skills.sh: `npx skills add tonydzi/job-apply-kit`. The plugin brings the 10 skills; your private `my/` and `data/` folders still come from the install steps above.
+
 ## The process
 
 ```mermaid
